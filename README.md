@@ -27,6 +27,7 @@ Notebook em Python para automatizar o primeiro corte de vídeos para o YouTube *
    - **`FPS`**: `30` ou `60` (exportado em taxa fixa CFR).
    - **`FUNDO_DESFOCADO_EM_VERTICAIS`**: preenche as laterais de vídeos verticais com o próprio vídeo desfocado.
    - **`ROTACIONAR_ARQUIVOS`**: rotação manual por arquivo, ex.: `IMG_0065.MOV:90, IMG_0067.MOV:-90`.
+   - **`TRECHOS_OBRIGATORIOS`**: garante a inclusão de momentos específicos no corte final, ex.: `IMG_0064.MOV@01:20-02:05, IMG_0073.MOV@45-70, IMG_0067.MOV` (aceita `MM:SS`, `HH:MM:SS`, segundos ou apenas o nome do arquivo inteiro).
    - **`NUM_TEASERS`** / **`DURACAO_CADA_TEASER`** / **`TEXTO_TEASER`**: configura o bloco inicial `"NESSE VÍDEO"`.
    - **`USAR_BARRA_INSCRICAO`** / **`SEGUNDOS_ANTES_DO_FIM`** / **`REMOVER_FUNDO_VERDE_BARRA`**: configura a barra final.
 4. No menu do Colab, clique em **Ambiente de execução → Executar tudo** (`Ctrl+F9`).
